@@ -1,0 +1,19 @@
+# Deep Learning & Math
+torch>=2.1.0
+torchvision>=0.16.0
+numpy>=1.24.0
+
+# Dataset Handling (Zero-setup PneumoniaMNIST)
+medmnist>=3.0.0
+
+# Computer Vision & Image Processing
+opencv-python>=4.8.0
+pillow>=10.0.0
+
+# Evaluation, Visualization & Progress
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+tqdm>=4.66.0
+
+# Web Interface
+streamlit>=1.50.0
